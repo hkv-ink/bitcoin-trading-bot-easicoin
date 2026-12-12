@@ -2,6 +2,10 @@
 
 面向 EasiCoin USDT 永续合约的 Windows 中文比特币自动交易软件。支持比特币（BTC）和以太坊（ETH），提供模拟账户、独立的实盘控制、持仓与订单记录、加密客服、公告和文件接收。
 
+## [BTC、ETH 永续合约策略回测与风险对比](https://hkv-ink.github.io/bitcoin-trading-bot-okx/bitcoin-ethereum-strategy-backtest/)
+
+2020–2026 年 3 倍杠杆历史模拟中，BTC 最大回撤为 45.46%，ETH 为 51.45%。试用前可先查看收益、费用和回测局限。
+
 ## 下载 Windows 安装包
 
 [下载 MountAlpha-EasiCoin-Setup.exe](https://github.com/hkv-ink/bitcoin-trading-bot-easicoin/releases/latest/download/MountAlpha-EasiCoin-Setup.exe) · [版本说明和 SHA-256 校验](https://github.com/hkv-ink/bitcoin-trading-bot-easicoin/releases/latest) · [中文安装说明](https://hkv-ink.github.io/bitcoin-trading-bot-okx/easicoin/)
