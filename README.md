@@ -20,7 +20,7 @@
 
 **分析大师能交易狗狗币、柴犬币或 PEPE 吗？** 目前只支持 BTC 和 ETH。 [查看 20 个币种的支持范围与回测对照](https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-trading-bot-coin-support/)
 
-[策略收益与最大回撤计算器](https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-strategy-returns-drawdown/) · [电脑版模拟交易与软件选择指南](https://hkv-ink.github.io/bitcoin-trading-bot-okx/windows-crypto-paper-trading/)
+[策略收益与回撤说明](https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-strategy-returns-drawdown/) · [电脑版模拟交易与软件选择指南](https://hkv-ink.github.io/bitcoin-trading-bot-okx/windows-crypto-paper-trading/)
 
 ## 下载 Windows 安装包
 
