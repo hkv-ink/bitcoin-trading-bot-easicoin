@@ -18,6 +18,8 @@
 
 以上为历史模拟，已扣交易手续费，未计资金费、额外滑点、市场冲击和强平。回测结果不代表实盘收益。
 
+**分析大师能交易狗狗币、柴犬币或 PEPE 吗？** 目前只支持 BTC 和 ETH。 [查看 20 个币种的支持范围与回测对照](https://hkv-ink.github.io/bitcoin-trading-bot-okx/crypto-trading-bot-coin-support/)
+
 ## 下载 Windows 安装包
 
 [下载 MountAlpha-EasiCoin-Setup.exe](https://github.com/hkv-ink/bitcoin-trading-bot-easicoin/releases/latest/download/MountAlpha-EasiCoin-Setup.exe) · [版本说明和 SHA-256 校验](https://github.com/hkv-ink/bitcoin-trading-bot-easicoin/releases/latest) · [中文安装说明](https://hkv-ink.github.io/bitcoin-trading-bot-okx/easicoin/)
