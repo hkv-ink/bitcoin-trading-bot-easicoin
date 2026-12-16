@@ -1,4 +1,8 @@
-# EasiCoin 分析大师下载 — MountAlpha 阿尔法峰比特币自动交易软件
+# EasiCoin 分析大师 · 比特币自动交易软件｜免费下载 Windows 版｜MountAlpha 阿尔法峰
+
+**可免费下载 Windows 安装包，体验 BTC、ETH 模拟交易。** 模拟无需交易所密钥，不会实际下单。实盘交易需另行授权。
+
+[Windows 版下载与安装指南](https://hkv-ink.github.io/bitcoin-trading-bot-okx/easicoin/)
 
 面向 EasiCoin USDT 永续合约的 Windows 中文比特币自动交易软件。支持比特币（BTC）和以太坊（ETH），提供模拟账户、独立的实盘控制、持仓与订单记录、加密客服、公告和文件接收。
 
